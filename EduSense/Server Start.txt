@@ -1,0 +1,7 @@
+cd "AI FACE EMOTION DETECTOR"
+python emotion_hud.py
+
+
+
+cd "AI FACE EMOTION DETECTOR"
+python view_sessions.py
